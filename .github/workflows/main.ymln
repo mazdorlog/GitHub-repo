@@ -1,0 +1,17 @@
+name: My CI/CD Pipeline in GitHub Action
+
+on:
+  push:
+    branches: main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+steps:
+  - uses: action/checkout@v4
+
+  - name: my first step
+    run: |
+      echo "this is my first step"
+      uname -a
